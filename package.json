@@ -1,0 +1,25 @@
+{
+  "name": "pulseanalytics-ai",
+  "version": "1.0.0",
+  "description": "Enterprise Business Intelligence & Predictive Analytics Platform",
+  "scripts": {
+    "install:all": "npm install --prefix client && npm install --prefix backend",
+    "build:client": "npm run build --prefix client",
+    "build:backend": "npm run build --prefix backend",
+    "build": "npm run build:backend && npm run build:client",
+    "dev:client": "npm run dev --prefix client",
+    "dev:backend": "npm run dev --prefix backend",
+    "seed": "npm run seed --prefix backend"
+  },
+  "keywords": [
+    "mern",
+    "react",
+    "express",
+    "mongodb",
+    "typescript",
+    "business-intelligence",
+    "predictive-analytics"
+  ],
+  "author": "Antigravity Dev Team",
+  "license": "MIT"
+}
